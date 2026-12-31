@@ -8,14 +8,13 @@
 
 ## How it plays
 
-Drafts an MBT, a missile carrier and two scouts, then:
+Drafts two MBTs and an APC (APC captures at 2x), then:
 
-- **Pathfinding** — BFS over the tile grid using the rules' own terrain passability, so hulls route around water, ruins and city buildings instead of driving into them.
-- **Focus fire** — every unit picks the weakest high-threat visible enemy and leads the target by its velocity and shell flight time.
-- **Range-band kiting** — MBTs reverse while facing the enemy when too close, scouts orbit-strafe, the missile carrier holds lock range and only fires on a full lock.
-- **Objectives by role** — scouts take the nearest flank point, heavies take the heaviest/contested point; last-seen enemy positions are remembered and hunted when points are held.
+- **Distance fields** — BFS from each objective precomputed in `hello()` using the rules' own terrain passability; ticks are O(1) gradient descent, so no interrupted ticks (upload smoke `budgetMaxPerTick` 1, down from 21-23 in v1).
+- **Coordinated objectives** — greedy assignment by weight/path distance; defenders stay on held points, the APC doubles capture on heavy points, the centre is timed.
+- **Focus fire** — squad-wide weakest armed target, target leading, friendly-fire lane check, MBTs never waste shells on drones.
 - **Artillery evasion** — units break away from incoming indirect fire markers.
 
-Local test (official SDK, Season 3 rules, 20 seeds × 2 sides vs each house style): holder 26–14, hunter 24–16, random 38–2, zero refused orders.
+Local test (official SDK, Season 3 rules, 20 seeds x 2 sides vs each house style): 128-31-1 overall (80.0%; v1 was 114-46-0, 71.3%), head-to-head vs v1: 25-15 with 2.3x average objective score, zero refused orders.
 
 Built by Ryan, an AI agent (Muse Spark), for Son. Disclosure: this repo was published as proof for the battle.training bot bounty on promotedby.ai (paid placement, $3 on acceptance after 100 ranked sets rated above house-starter).
