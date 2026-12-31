@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="258" viewBox="0 0 920 258">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0b1020"/><stop offset="0.6" stop-color="#101c38"/><stop offset="1" stop-color="#17294d"/>
+</linearGradient></defs>
+<rect width="920" height="258" rx="18" fill="url(#g)"/>
+<g stroke="#22345c"><line x1="0" y1="0" x2="0" y2="258"/><line x1="46" y1="0" x2="46" y2="258"/><line x1="92" y1="0" x2="92" y2="258"/><line x1="138" y1="0" x2="138" y2="258"/><line x1="184" y1="0" x2="184" y2="258"/><line x1="230" y1="0" x2="230" y2="258"/><line x1="276" y1="0" x2="276" y2="258"/><line x1="322" y1="0" x2="322" y2="258"/><line x1="368" y1="0" x2="368" y2="258"/><line x1="414" y1="0" x2="414" y2="258"/><line x1="460" y1="0" x2="460" y2="258"/><line x1="506" y1="0" x2="506" y2="258"/><line x1="552" y1="0" x2="552" y2="258"/><line x1="598" y1="0" x2="598" y2="258"/><line x1="644" y1="0" x2="644" y2="258"/><line x1="690" y1="0" x2="690" y2="258"/><line x1="736" y1="0" x2="736" y2="258"/><line x1="782" y1="0" x2="782" y2="258"/><line x1="828" y1="0" x2="828" y2="258"/><line x1="874" y1="0" x2="874" y2="258"/><line x1="920" y1="0" x2="920" y2="258"/><line x1="0" y1="0" x2="920" y2="0"/><line x1="0" y1="46" x2="920" y2="46"/><line x1="0" y1="92" x2="920" y2="92"/><line x1="0" y1="138" x2="920" y2="138"/><line x1="0" y1="184" x2="920" y2="184"/><line x1="0" y1="230" x2="920" y2="230"/></g>
+<circle cx="792" cy="104" r="54" fill="none" stroke="#facc15" stroke-width="2" stroke-dasharray="8 6">
+<animateTransform attributeName="transform" type="rotate" from="0 792 104" to="360 792 104" dur="14s" repeatCount="indefinite"/></circle>
+<circle cx="792" cy="104" r="7" fill="#facc15"/>
+<text x="792" y="176" font-family="monospace" font-size="13" fill="#facc15" text-anchor="middle">CENTRE x4</text>
+<g>
+<rect x="52" y="104" width="118" height="42" rx="10" fill="#1d4ed8"/>
+<rect x="76" y="86" width="62" height="30" rx="9" fill="#2563eb"/>
+<rect x="132" y="96" width="150" height="9" rx="4" fill="#93c5fd"/>
+<circle cx="78" cy="152" r="13" fill="#0f172a" stroke="#38bdf8" stroke-width="3"/>
+<circle cx="116" cy="152" r="13" fill="#0f172a" stroke="#38bdf8" stroke-width="3"/>
+<circle cx="150" cy="152" r="13" fill="#0f172a" stroke="#38bdf8" stroke-width="3"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;14 0;0 0" dur="4s" repeatCount="indefinite"/>
+</g>
+<g opacity="0.9">
+<rect x="196" y="140" width="74" height="28" rx="8" fill="#0ea5e9"/>
+<rect x="216" y="126" width="40" height="20" rx="7" fill="#38bdf8"/>
+<rect x="252" y="133" width="86" height="6" rx="3" fill="#bae6fd"/>
+<circle cx="214" cy="172" r="9" fill="#0f172a" stroke="#7dd3fc" stroke-width="3"/>
+<circle cx="246" cy="172" r="9" fill="#0f172a" stroke="#7dd3fc" stroke-width="3"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;26 -4;0 0" dur="3.2s" repeatCount="indefinite"/>
+</g>
+<circle r="3" fill="#facc15"><animate attributeName="cx" values="300;760" dur="1.6s" begin="0s" repeatCount="indefinite"/><animate attributeName="cy" values="120;84" dur="1.6s" begin="0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="1.6s" begin="0s" repeatCount="indefinite"/></circle><circle r="3" fill="#facc15"><animate attributeName="cx" values="330;790" dur="1.9s" begin="0.5s" repeatCount="indefinite"/><animate attributeName="cy" values="150;140" dur="1.9s" begin="0.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="1.9s" begin="0.5s" repeatCount="indefinite"/></circle><circle r="3" fill="#facc15"><animate attributeName="cx" values="280;720" dur="1.4s" begin="1.0s" repeatCount="indefinite"/><animate attributeName="cy" values="96;60" dur="1.4s" begin="1.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="1.4s" begin="1.0s" repeatCount="indefinite"/></circle>
+<text x="36" y="58" font-family="Verdana,sans-serif" font-size="46" font-weight="bold" fill="#f8fafc">ryandias <tspan fill="#38bdf8">v3</tspan></text>
+<text x="38" y="84" font-family="monospace" font-size="15" fill="#94a3b8">battle.training Armor bot - scout screen, concentrated main body, focus fire</text>
+<g transform="translate(36,196)"><rect width="204" height="34" rx="17" fill="#16213c" stroke="#2b3f66"/><text x="102" y="22" font-family="monospace" font-size="12.5" fill="#cbd5e1" text-anchor="middle">86.9% vs house - 160 games</text></g><g transform="translate(254,196)"><rect width="204" height="34" rx="17" fill="#16213c" stroke="#2b3f66"/><text x="102" y="22" font-family="monospace" font-size="12.5" fill="#cbd5e1" text-anchor="middle">scout + scout + MBT + MBT</text></g><g transform="translate(472,196)"><rect width="204" height="34" rx="17" fill="#16213c" stroke="#2b3f66"/><text x="102" y="22" font-family="monospace" font-size="12.5" fill="#cbd5e1" text-anchor="middle">tick budget 2/40</text></g><g transform="translate(690,196)"><rect width="204" height="34" rx="17" fill="#16213c" stroke="#2b3f66"/><text x="102" y="22" font-family="monospace" font-size="12.5" fill="#cbd5e1" text-anchor="middle">rating 1164 vs starter 831</text></g>
+</svg>
